@@ -1,0 +1,29 @@
+:root {
+  /* 🎨 Paleta de Cores */
+  --color-primary: #00897b;
+  --color-secondary: #00bfa5;
+  --color-accent: #ffb300;
+  --color-success: #4caf50;
+  --color-danger: #e53935;
+  --color-warning: #fbc02d;
+  --color-light: #f9f9f9;
+  --color-dark: #333333;
+
+  /* 🅰️ Tipografia */
+  --font-xs: 0.75rem;
+  --font-sm: 0.875rem;
+  --font-md: 1rem;
+  --font-lg: 1.25rem;
+  --font-xl: 1.75rem;
+
+  /* 📏 Espaçamentos (sistema modular 8px) */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+}
