@@ -282,3 +282,10 @@ footer {
     display: block;
   }
 }
+
+/* SPA/Forms enhancements */
+.form-errors { margin: 1rem 0; }
+.alert.error { padding: .75rem 1rem; border: 1px solid #c00; background: #fee; border-radius: .5rem; }
+.field-hint { font-size: .9rem; color: #c00; margin-top: .25rem; }
+.is-invalid { border-color: #c00 !important; outline-color: #c00 !important; }
+nav a.active { font-weight: 700; text-decoration: underline; }
